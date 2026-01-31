@@ -1,0 +1,108 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+.main-container{
+    background-color: aquamarine;
+    width: 100%;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.container{
+    min-height: 20vh;
+    width: 30vw;
+    border: 1px solid black;
+    padding: 20px;
+    border-radius: 10px;
+    background-color: white;
+    font-family: Arial, Helvetica, sans-serif;
+}
+[type="text"]{
+    height: 35px;
+    width: 80%;
+    border: none;
+    outline: none;
+    padding-left: 10px;
+    font-size: 18px;
+    border-radius: 5px;
+    background-color: rgb(215, 200, 200);
+}
+button{
+    padding:8px 17px;
+    border: none;
+    outline: none;
+    cursor: pointer;
+    font-size: 16px;
+     border-radius: 5px;
+     background-color: rgb(174, 166, 166);
+     transition: 0.3s;
+}
+button:hover{
+    background-color: grey;
+}
+ul li{
+    list-style-type: none;
+    /* padding: 20px 10px; */
+    padding-top: 30px;
+    padding-left: 50px;
+    padding-bottom: 10px;
+    font-size: 17px;
+    text-transform: uppercase;
+    border-bottom: 0.5px solid black;
+    /* display: flex;
+    justify-content: space-between;
+    align-items: center; */
+    position: relative;
+}
+ul li span{
+    cursor: pointer;
+    font-size: 20px;
+    height: 30px;
+    width: 30px;
+    border-radius: 50%;
+    text-align: center;
+    position: absolute;
+    right: 20px;
+    bottom: 5px;
+}
+ul li span:hover{
+   background: #edeef0;
+}
+ul li::before{
+    content: '';
+    position: absolute;
+    top: 22px;
+    left: 0;
+    bottom: 0;
+    height: 30px;
+    width: 30px;
+   background-image: url("images/unchecked.png");
+   background-size: cover;
+   cursor: pointer;
+}
+ul li.checked{
+    text-decoration: line-through;
+     color: #555;
+}
+ul li.checked::before{
+    background-image: url("images/checked.png");
+}
+
+
+
+@media only screen and (max-width:570px){
+    .container{
+        width: 70%;
+    }
+    [type="text"]{
+    height: 35px;
+    width: 75%;
+    font-size: 17px;
+}
+button{
+    font-size: 15px;
+}
+}
